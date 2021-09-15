@@ -1,0 +1,1 @@
+![Process View of Paritfy](https://github.com/CSC4790-Fall2021-Org/senior-project-partify/blob/main/Modelstorming%20Images/ProcessView.png)
