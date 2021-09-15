@@ -1,1 +1,1 @@
-Our primary tech stack will be consisting of Angular,the Spotify API, and Tensorflow.
+Our primary tech stack will be consisting of NodeJS, Angular, the Spotify API, and Tensorflow.
